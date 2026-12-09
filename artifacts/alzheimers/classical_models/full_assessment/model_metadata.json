@@ -1,0 +1,88 @@
+{
+  "configuration": "full_assessment",
+  "feature_columns": [
+    "numeric__Age",
+    "numeric__BMI",
+    "numeric__AlcoholConsumption",
+    "numeric__PhysicalActivity",
+    "numeric__DietQuality",
+    "numeric__SleepQuality",
+    "numeric__SystolicBP",
+    "numeric__DiastolicBP",
+    "numeric__CholesterolTotal",
+    "numeric__CholesterolLDL",
+    "numeric__CholesterolHDL",
+    "numeric__CholesterolTriglycerides",
+    "numeric__MMSE",
+    "numeric__FunctionalAssessment",
+    "numeric__ADL",
+    "binary__Gender",
+    "binary__Smoking",
+    "binary__FamilyHistoryAlzheimers",
+    "binary__CardiovascularDisease",
+    "binary__Diabetes",
+    "binary__Depression",
+    "binary__HeadInjury",
+    "binary__Hypertension",
+    "binary__MemoryComplaints",
+    "binary__BehavioralProblems",
+    "binary__Confusion",
+    "binary__Disorientation",
+    "binary__PersonalityChanges",
+    "binary__DifficultyCompletingTasks",
+    "binary__Forgetfulness",
+    "categorical__Ethnicity_0.0",
+    "categorical__Ethnicity_1.0",
+    "categorical__Ethnicity_2.0",
+    "categorical__Ethnicity_3.0",
+    "categorical__EducationLevel_0.0",
+    "categorical__EducationLevel_1.0",
+    "categorical__EducationLevel_2.0",
+    "categorical__EducationLevel_3.0"
+  ],
+  "target": "Diagnosis",
+  "seed": 42,
+  "classification_threshold": 0.5,
+  "preprocessor": {
+    "path": "artifacts/alzheimers/preprocessors/full_assessment/alzheimers_preprocessor.joblib",
+    "sha256": "6fd3a1549f4046fb698828c8ea6a984a3338be19264b03fd1c0bd51367c3dea0"
+  },
+  "models": {
+    "logistic_regression": {
+      "path": "artifacts/alzheimers/classical_models/full_assessment/logistic_regression.joblib",
+      "sha256": "4e18eac4e50a6aeea64656dac99cac63a00c4bf65bcdad28e6507d56c9e204e4"
+    },
+    "random_forest": {
+      "path": "artifacts/alzheimers/classical_models/full_assessment/random_forest.joblib",
+      "sha256": "0bdefaee85b65f4c87768beefcd7d5ded8318023e172252e0d494f150eabc534"
+    },
+    "svm": {
+      "path": "artifacts/alzheimers/classical_models/full_assessment/svm.joblib",
+      "sha256": "7baaf24a042530742e60e624797d10141e4f54aa37047b4e37e047bef211fd35"
+    },
+    "xgboost": {
+      "path": "artifacts/alzheimers/classical_models/full_assessment/xgboost.joblib",
+      "sha256": "7f4f288aa9aaa6d7d835844c70eeff0830035b554500339c6ee4c4ec63494d14"
+    }
+  },
+  "train_dataset": {
+    "path": "datasets/processed/alzheimers/classical/full_assessment/alzheimers_train.csv",
+    "sha256": "2beb6688be8ee53d5c76fce0c5347301ef0fbf25122b0273b99f9f67f9bc283f"
+  },
+  "validation_dataset": {
+    "path": "datasets/processed/alzheimers/classical/full_assessment/alzheimers_validation.csv",
+    "sha256": "dd46e5a1b34207867716d5240e6febaa1c12a7604c35071a7534fc934028627a"
+  },
+  "preprocessing_metadata_sha256": "47f116614b32c90f5eaf09f669bb51ad78579c5c8420497fc63c3cb142bd80c5",
+  "training_source_sha256": "a95bf1cbf941b7f156d48df2326a4fed3671e51f928d809d233606987cd05189",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "test_set_used": false,
+  "research_only": true
+}

@@ -1,0 +1,102 @@
+{
+    "dataset": "Cardiovascular Disease Dataset",
+    "target": "cardio",
+    "target_definition": "Recorded cardiovascular disease status in the dataset",
+    "random_seed": 42,
+    "split_ratio": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "samples": {
+        "train": 48003,
+        "validation": 10287,
+        "test": 10287
+    },
+    "class_distribution": {
+        "train": {
+            "0": 24252,
+            "1": 23751
+        },
+        "validation": {
+            "0": 5197,
+            "1": 5090
+        },
+        "test": {
+            "0": 5197,
+            "1": 5090
+        }
+    },
+    "raw_feature_order": [
+        "age_years",
+        "height",
+        "weight",
+        "ap_hi",
+        "ap_lo",
+        "gender",
+        "cholesterol",
+        "gluc",
+        "smoke",
+        "alco",
+        "active"
+    ],
+    "classical_feature_order": [
+        "numeric__age_years",
+        "numeric__height",
+        "numeric__weight",
+        "numeric__ap_hi",
+        "numeric__ap_lo",
+        "categorical__gender_1",
+        "categorical__gender_2",
+        "categorical__cholesterol_1",
+        "categorical__cholesterol_2",
+        "categorical__cholesterol_3",
+        "categorical__gluc_1",
+        "categorical__gluc_2",
+        "categorical__gluc_3",
+        "binary__smoke",
+        "binary__alco",
+        "binary__active"
+    ],
+    "quantum": {
+        "quantum_features": [
+            "q_feature_0",
+            "q_feature_1",
+            "q_feature_2",
+            "q_feature_3"
+        ],
+        "pca_explained_variance_ratio": [
+            0.3136768332264708,
+            0.21060994833129196,
+            0.13901169297973506,
+            0.10828827500752027
+        ],
+        "total_explained_variance": 0.771586749545018
+    },
+    "cleaning": {
+        "original_rows": 70000,
+        "after_target_validation": 70000,
+        "after_plausibility_checks": 68635,
+        "conflicting_label_rows": 34,
+        "exact_duplicates_removed": 24,
+        "clean_rows": 68577,
+        "removed_rows": 1423,
+        "missing_values_after_cleaning": {
+            "gender": 0,
+            "height": 0,
+            "weight": 0,
+            "ap_hi": 0,
+            "ap_lo": 0,
+            "cholesterol": 0,
+            "gluc": 0,
+            "smoke": 0,
+            "alco": 0,
+            "active": 0,
+            "cardio": 0,
+            "age_years": 0
+        }
+    },
+    "preprocessing_fitted_on": "Training partition only",
+    "test_set_status": "Reserved for final evaluation",
+    "research_only": true
+}

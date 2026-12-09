@@ -1,0 +1,43 @@
+{
+    "dataset_name": "Cardiovascular Disease Dataset",
+    "source": "https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset",
+    "total_records": 70000,
+    "total_columns": 13,
+    "features": [
+        "age",
+        "gender",
+        "height",
+        "weight",
+        "ap_hi",
+        "ap_lo",
+        "cholesterol",
+        "gluc",
+        "smoke",
+        "alco",
+        "active"
+    ],
+    "target": "cardio",
+    "target_definition": "Recorded cardiovascular disease status in the source dataset",
+    "target_distribution": {
+        "0": 35021,
+        "1": 34979
+    },
+    "missing_values": {
+        "id": 0,
+        "age": 0,
+        "gender": 0,
+        "height": 0,
+        "weight": 0,
+        "ap_hi": 0,
+        "ap_lo": 0,
+        "cholesterol": 0,
+        "gluc": 0,
+        "smoke": 0,
+        "alco": 0,
+        "active": 0,
+        "cardio": 0
+    },
+    "duplicate_rows": 0,
+    "invalid_target_values": 0,
+    "research_only": true
+}

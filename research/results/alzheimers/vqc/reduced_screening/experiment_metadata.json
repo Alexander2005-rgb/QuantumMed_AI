@@ -1,0 +1,61 @@
+{
+  "configuration": "reduced_screening",
+  "preprocessing_metadata_sha256": "47f116614b32c90f5eaf09f669bb51ad78579c5c8420497fc63c3cb142bd80c5",
+  "matched_subset_indices_sha256": "ead9ca1f4e450544c9cd7f1d10318c8d79276d736245377da25713cbc1e39156",
+  "qsvm_experiment_metadata_sha256": "8665cec7b3a842002148b2b8a1788c262713d7921a4629b55c0dcec6a7395b65",
+  "train_subset_sha256": "6c5b34695be3fbeee3c71ee54a92a08a19969cb724ad8df1ae931271f723f14e",
+  "validation_subset_sha256": "ff0a0bd8598453b09af54b461bcff17e0151248f5a11903a059634048ea5c91a",
+  "qsvm_metrics_sha256": "4c6e3e238aa7dc5209ec6864de495fe72c532249194663df9100028325dd29fb",
+  "qsvm_predictions_sha256": "09c9ad75a578f50057368adf822f61df81cee43ed7cc08f492359bc1a1d1296c",
+  "matched_classical_svm_metrics_sha256": "54e0b7bae39a7b61bf5946ef0477bb4610c33356bd9db86b7eac188ec7b437de",
+  "matched_classical_svm_predictions_sha256": "9e87a41f8335ce1bfc74f09792ef95de5e285c25ec4f28ae8ad8a9f149ab7207",
+  "feature_columns": [
+    "q_feature_0",
+    "q_feature_1",
+    "q_feature_2",
+    "q_feature_3"
+  ],
+  "num_qubits": 4,
+  "feature_reps": 2,
+  "ansatz_reps": 2,
+  "entanglement": "linear",
+  "trainable_parameters": 12,
+  "optimizer": "COBYLA",
+  "maxiter": 100,
+  "shots": 1024,
+  "seed": 42,
+  "inference_seed": 43,
+  "loss": "cross_entropy",
+  "interpret": "hamming_parity",
+  "threshold": 0.5,
+  "optimizer_result": {
+    "success": null,
+    "nfev": 100,
+    "message": "",
+    "final_objective": 0.9387522773274709
+  },
+  "train_samples": 200,
+  "validation_samples": 100,
+  "matched_qsvm_subsets": true,
+  "model_sha256": "ff01546c52e57c741fce2f0664579d8b703ca20d9a0a5f048a840ba721e32164",
+  "predictions_sha256": "e6ed7a6e6017f211d1584a6aa6e4d43d74cb466822e63459b8f86cfc1559ddb8",
+  "history_sha256": "0d6b285f250bc86395682b5807979431e4102a1d736c03a4cb7a4d38ad6112e1",
+  "metrics_sha256": "2953fcc480b684c6bcad26eb28da4b5be7ffd8ba072df092b497db1d5cf1dbb2",
+  "versions": {
+    "qiskit": "2.6.2",
+    "qiskit-machine-learning": "0.9.1",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "source_hashes": {
+    "vqc_model": "763b0f8f27a1064b54b8dad894e9b705772f62ecf7abc1afe0c276fa458c0334",
+    "train_vqc": "36ce3bdcd784feca1bf9e57dcb98abe59827175f331cdd0cf5860f7735ae68a6",
+    "qsvm_model": "0b9dd9e25f580db93a256b09b1286babb28ebdac6f374e75d7dea975737e16fb",
+    "train_qsvm": "a470d6cef2948728d3e734ce1fbac2a6600869665fc2adfb50c85340b907940b"
+  },
+  "timing_note": "Median of three full validation calls including fresh sampler/QNN construction; batch throughput not single-record latency.",
+  "test_set_used": false,
+  "research_only": true
+}

@@ -1,0 +1,33 @@
+feature,target_correlation,absolute_correlation,requires_temporal_review,included_in_reduced_configuration,assessment
+FunctionalAssessment,-0.37012966132998265,0.37012966132998265,True,False,Potentially diagnosis-related; verify prediction-time availability
+ADL,-0.32332526980495535,0.32332526980495535,True,False,Potentially diagnosis-related; verify prediction-time availability
+MemoryComplaints,0.31930385285019464,0.31930385285019464,True,False,Potentially diagnosis-related; verify prediction-time availability
+MMSE,-0.24715637894495104,0.24715637894495104,True,False,Potentially diagnosis-related; verify prediction-time availability
+BehavioralProblems,0.20891505938864188,0.20891505938864188,True,False,Potentially diagnosis-related; verify prediction-time availability
+SystolicBP,-0.062169618253365824,0.062169618253365824,False,True,Review provenance
+SleepQuality,-0.058984380391106234,0.058984380391106234,False,True,Review provenance
+CholesterolTriglycerides,0.04883263538967527,0.04883263538967527,False,True,Review provenance
+CholesterolHDL,0.048180438935806556,0.048180438935806556,False,True,Review provenance
+FamilyHistoryAlzheimers,-0.03542942441619539,0.03542942441619539,False,True,Review provenance
+Hypertension,0.03510983246891477,0.03510983246891477,False,True,Review provenance
+PersonalityChanges,-0.034797585078086134,0.034797585078086134,True,False,Potentially diagnosis-related; verify prediction-time availability
+Diabetes,-0.029894676723964324,0.029894676723964324,False,True,Review provenance
+CholesterolLDL,-0.025289851773305908,0.025289851773305908,False,True,Review provenance
+Confusion,-0.022747376013152916,0.022747376013152916,True,False,Potentially diagnosis-related; verify prediction-time availability
+BMI,0.021657903982074223,0.021657903982074223,False,True,Review provenance
+DiastolicBP,0.021555257440127117,0.021555257440127117,False,True,Review provenance
+CardiovascularDisease,0.021139106111006438,0.021139106111006438,False,True,Review provenance
+Smoking,-0.018153494926430785,0.018153494926430785,False,True,Review provenance
+PhysicalActivity,0.017633512310314747,0.017633512310314747,False,True,Review provenance
+Disorientation,-0.016832022698489928,0.016832022698489928,True,False,Potentially diagnosis-related; verify prediction-time availability
+Depression,-0.01032840433500847,0.01032840433500847,False,True,Review provenance
+HeadInjury,-0.008737567111602033,0.008737567111602033,False,True,Review provenance
+DifficultyCompletingTasks,0.008011103762771726,0.008011103762771726,True,False,Potentially diagnosis-related; verify prediction-time availability
+Gender,-0.006716533644405171,0.006716533644405171,False,True,Review provenance
+AlcoholConsumption,-0.006553991499709249,0.006553991499709249,False,True,Review provenance
+Age,-0.005891839035767461,0.005891839035767461,False,True,Review provenance
+DietQuality,0.0033091462485062228,0.0033091462485062228,False,True,Review provenance
+Forgetfulness,-0.0023159373810491147,0.0023159373810491147,True,False,Potentially diagnosis-related; verify prediction-time availability
+CholesterolTotal,-0.002224576592436032,0.002224576592436032,False,True,Review provenance
+Ethnicity,,,False,True,Review provenance
+EducationLevel,,,False,True,Review provenance

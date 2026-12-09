@@ -1,0 +1,29 @@
+{
+    "dataset": "Cardiovascular Disease Dataset",
+    "target": "cardio",
+    "target_definition": "Recorded cardiovascular disease status in the source dataset",
+    "feature_columns": [
+        "numeric__age_years",
+        "numeric__height",
+        "numeric__weight",
+        "numeric__ap_hi",
+        "numeric__ap_lo",
+        "categorical__gender_1",
+        "categorical__gender_2",
+        "categorical__cholesterol_1",
+        "categorical__cholesterol_2",
+        "categorical__cholesterol_3",
+        "categorical__gluc_1",
+        "categorical__gluc_2",
+        "categorical__gluc_3",
+        "binary__smoke",
+        "binary__alco",
+        "binary__active"
+    ],
+    "classification_threshold": 0.5,
+    "random_seed": 42,
+    "preprocessor": "artifacts/cardiovascular/preprocessors/cardio_preprocessor.joblib",
+    "selection_split": "validation",
+    "test_set_used": false,
+    "research_only": true
+}

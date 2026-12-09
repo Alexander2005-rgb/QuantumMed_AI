@@ -1,0 +1,241 @@
+{
+  "disease": "alzheimers",
+  "configuration": "full_assessment",
+  "model": "hybrid",
+  "model_seed": 11,
+  "model_version": "976cdc2a8a15",
+  "checkpoint_sha256": "976cdc2a8a15ba8e8c09caee455a5e7eb11275bcbc3c6e3ff43a281a9c1b754d",
+  "manifest_sha256": "6d6e9a5174e75e5ab11425b91e660dccb135f4f7b9d4aeb8fa323403ab87ae9d",
+  "explanation_method": "SHAP Permutation",
+  "feature_space": "original_features",
+  "output_space": "positive_probability",
+  "background_samples": 16,
+  "explained_samples": 32,
+  "background_partition": "train",
+  "explanation_partition": "validation",
+  "research_only": true,
+  "disclaimer": "Research and educational use only. Synthetic dataset classification, not a medical diagnosis or estimate of future Alzheimer disease risk. SHAP contributions describe model behaviour, not medical causation.",
+  "preprocessor_sha256": "6fd3a1549f4046fb698828c8ea6a984a3338be19264b03fd1c0bd51367c3dea0",
+  "selection_bundle_sha256": "1aca441346be49d4b4723030e10a9a0b4b32640eeb997dc15da5856e32b1453a",
+  "train_sha256": "2beb6688be8ee53d5c76fce0c5347301ef0fbf25122b0273b99f9f67f9bc283f",
+  "validation_sha256": "dd46e5a1b34207867716d5240e6febaa1c12a7604c35071a7534fc934028627a",
+  "original_train_sha256": "d153127589fa74432e77cd4e607672edc7e1b95c6a815d7e10c0dbbd876c5128",
+  "original_validation_sha256": "e8951f40c6920bf5677d80e48be69a6d45e41387e6653059d78e82be9a284846",
+  "feature_columns": [
+    "Age",
+    "Gender",
+    "Ethnicity",
+    "EducationLevel",
+    "BMI",
+    "Smoking",
+    "AlcoholConsumption",
+    "PhysicalActivity",
+    "DietQuality",
+    "SleepQuality",
+    "FamilyHistoryAlzheimers",
+    "CardiovascularDisease",
+    "Diabetes",
+    "Depression",
+    "HeadInjury",
+    "Hypertension",
+    "SystolicBP",
+    "DiastolicBP",
+    "CholesterolTotal",
+    "CholesterolLDL",
+    "CholesterolHDL",
+    "CholesterolTriglycerides",
+    "MMSE",
+    "FunctionalAssessment",
+    "MemoryComplaints",
+    "BehavioralProblems",
+    "ADL",
+    "Confusion",
+    "Disorientation",
+    "PersonalityChanges",
+    "DifficultyCompletingTasks",
+    "Forgetfulness"
+  ],
+  "seed": 42,
+  "max_evals": 195,
+  "permutation_budget": 3,
+  "masker": "Independent",
+  "background_positions": [
+    15,
+    109,
+    413,
+    418,
+    533,
+    587,
+    726,
+    818,
+    985,
+    1142,
+    1169,
+    1293,
+    1346,
+    1384,
+    1488,
+    1502
+  ],
+  "explanation_positions": [
+    10,
+    16,
+    19,
+    27,
+    30,
+    41,
+    45,
+    71,
+    107,
+    109,
+    119,
+    141,
+    144,
+    149,
+    165,
+    169,
+    180,
+    182,
+    190,
+    191,
+    205,
+    222,
+    227,
+    236,
+    244,
+    248,
+    250,
+    257,
+    272,
+    274,
+    287,
+    297
+  ],
+  "background_source_indices": [
+    23,
+    156,
+    569,
+    577,
+    742,
+    819,
+    1023,
+    1159,
+    1402,
+    1623,
+    1660,
+    1851,
+    1926,
+    1982,
+    2129,
+    2147
+  ],
+  "explanation_source_indices": [
+    58,
+    104,
+    111,
+    180,
+    188,
+    268,
+    292,
+    472,
+    730,
+    738,
+    842,
+    977,
+    994,
+    1035,
+    1135,
+    1148,
+    1218,
+    1227,
+    1286,
+    1288,
+    1355,
+    1491,
+    1526,
+    1593,
+    1637,
+    1661,
+    1676,
+    1714,
+    1809,
+    1820,
+    1920,
+    1987
+  ],
+  "waterfall_sample_indices": [
+    27,
+    21,
+    8
+  ],
+  "baseline_probability": 0.2955976699013263,
+  "max_additivity_error": 1.1102230246251565e-16,
+  "additivity_tolerance": 0.0001,
+  "explanation_time_seconds": 26.541337100003147,
+  "shap_version": "0.51.0",
+  "torch_version": "2.15.0",
+  "test_partition_used_for_explanations": false,
+  "created_at": "2026-11-30T17:23:42.687988+00:00",
+  "files": [
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/explained_original_features.csv",
+      "sha256": "2c5a9f9ce75f1fc846a503a65644b7675c4d0800080c52c88e9045b7a8b0da82"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/global_feature_importance.png",
+      "sha256": "9bda0c84fac5ab491592731b285d05eefe144e49b7feb0e534d98b55318cfb2e"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/global_feature_importance.svg",
+      "sha256": "157eaa9922978f38f599b2bb8371aa94d7652eee02cc2a1cc402bdc7d2217f9c"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/shap_beeswarm.png",
+      "sha256": "c4d0bdb024891dd7f614696ece93a9c6667d0fe75c3691a92375054a4c1513f4"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/shap_beeswarm.svg",
+      "sha256": "5676ca5f4554c7328cc9679528101496da47b805d01c73570d2066e5d71df45b"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/waterfall_0.png",
+      "sha256": "8de0c1861cb9fc5ac9f7a05e3c05f076867233616d510f6bea18754435ac39c4"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/waterfall_0.svg",
+      "sha256": "ee636703d8e66586d7b67944448e28a2b190652c64c608372244ba6b98a386e5"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/waterfall_1.png",
+      "sha256": "8d257d12554331ce5ae4b8003cd52eac161818b9fe03424e9020d9cd47cb1c13"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/waterfall_1.svg",
+      "sha256": "b64b7551230d00eae336f98c49998aad4a7f65e15e9e376a1b821174d0bcb684"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/waterfall_2.png",
+      "sha256": "c568c83974ad9b5b0504e998b1401184a74b6280043bfa31b5fe48f6a3111e78"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/figures/waterfall_2.svg",
+      "sha256": "e0e8275e3ac8af00da7742b07801afa7208405a7eb4721fc1c1ad48288fbfff1"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/global_feature_importance.csv",
+      "sha256": "d43e170351f6c780be8534f99d45ff7a238a0f73ac74b2881daae91c7a4209f8"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/shap_background.csv",
+      "sha256": "fe84b9a377bf06a6667e41ee2c36a1963f31dd00afce77381312f00ef555d5b4"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/shap_explanations.json",
+      "sha256": "6ee945a448dd884a9c6480b4600900b6ed03c8523bab07a709bd0a7bd54d2159"
+    },
+    {
+      "path": "research/results/alzheimers/explainability/full_assessment/shap_values.csv",
+      "sha256": "b74162c7169de2882416abf4794172e95c38644ab31d54c58ed80062473ef570"
+    }
+  ]
+}

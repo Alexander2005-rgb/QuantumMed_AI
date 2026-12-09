@@ -1,0 +1,21 @@
+{
+    "accuracy": 0.7282978516574317,
+    "precision": 0.7524752475247525,
+    "sensitivity": 0.6719056974459725,
+    "specificity": 0.7835289590148162,
+    "f1_score": 0.7099117799688636,
+    "roc_auc": 0.7927386700729944,
+    "average_precision": 0.7771763680119104,
+    "mcc": 0.45852475453824154,
+    "brier_score": 0.18617573380470276,
+    "true_negative": 4072,
+    "false_positive": 1125,
+    "false_negative": 1670,
+    "true_positive": 3420,
+    "model": "logistic_regression",
+    "training_time_seconds": 1.1257079999995767,
+    "train_samples": 48003,
+    "validation_samples": 10287,
+    "feature_count": 16,
+    "threshold": 0.5
+}

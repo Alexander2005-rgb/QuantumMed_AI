@@ -1,0 +1,31 @@
+{
+    "experiment": "Cardiovascular PennyLane QNN",
+    "num_qubits": 4,
+    "num_layers": 2,
+    "embedding": "AngleEmbedding",
+    "rotation": "Y",
+    "ansatz": "StronglyEntanglingLayers",
+    "measurement": "Pauli-Z expectation",
+    "simulator": "default.qubit",
+    "shots": null,
+    "differentiation": "backprop",
+    "optimizer": "Adam",
+    "learning_rate": 0.01,
+    "batch_size": 16,
+    "max_epochs": 50,
+    "early_stopping_patience": 10,
+    "feature_columns": [
+        "q_feature_0",
+        "q_feature_1",
+        "q_feature_2",
+        "q_feature_3"
+    ],
+    "seed": 42,
+    "train_subset_sha256": "8b58aec968e9fffc0d3cad6c3fbce6eb12bbdcd6a73625166a22bb41b1c9719e",
+    "validation_subset_sha256": "0216fd5c290555ca4d2e726d51f7f8d6b411596ac9d1726f49895d456cc7c734",
+    "pennylane_version": "0.45.1",
+    "torch_version": "2.15.0+cpu",
+    "matched_qsvm_vqc_subsets": true,
+    "test_set_used": false,
+    "research_only": true
+}

@@ -1,0 +1,21 @@
+{
+    "accuracy": 0.7376300184699135,
+    "precision": 0.7528018608585325,
+    "sensitivity": 0.6994106090373281,
+    "specificity": 0.7750625360785068,
+    "f1_score": 0.7251247581220084,
+    "roc_auc": 0.8021643701803178,
+    "average_precision": 0.7860724537760385,
+    "mcc": 0.4759956216993653,
+    "brier_score": 0.17984388768672943,
+    "true_negative": 4028,
+    "false_positive": 1169,
+    "false_negative": 1530,
+    "true_positive": 3560,
+    "model": "xgboost",
+    "training_time_seconds": 3.316327900000033,
+    "train_samples": 48003,
+    "validation_samples": 10287,
+    "feature_count": 16,
+    "threshold": 0.5
+}

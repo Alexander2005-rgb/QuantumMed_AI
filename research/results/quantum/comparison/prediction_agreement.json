@@ -1,0 +1,7 @@
+{
+    "validation_samples": 40,
+    "prediction_agreement": 0.5,
+    "prediction_agreement_percentage": 50.0,
+    "qsvm_correct_predictions": 32,
+    "vqc_correct_predictions": 22
+}

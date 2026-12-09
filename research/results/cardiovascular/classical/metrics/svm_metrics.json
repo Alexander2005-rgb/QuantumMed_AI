@@ -1,0 +1,21 @@
+{
+    "accuracy": 0.7346165062700496,
+    "precision": 0.7468619246861925,
+    "sensitivity": 0.7013752455795678,
+    "specificity": 0.7671733692514913,
+    "f1_score": 0.723404255319149,
+    "roc_auc": 0.791674526598956,
+    "average_precision": 0.7743140577766147,
+    "mcc": 0.46969768680205554,
+    "brier_score": 0.1845451014317495,
+    "true_negative": 3987,
+    "false_positive": 1210,
+    "false_negative": 1520,
+    "true_positive": 3570,
+    "model": "svm",
+    "training_time_seconds": 387.76990579999983,
+    "train_samples": 48003,
+    "validation_samples": 10287,
+    "feature_count": 16,
+    "threshold": 0.5
+}

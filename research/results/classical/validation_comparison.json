@@ -1,0 +1,62 @@
+[
+    {
+        "model": "Logistic Regression",
+        "accuracy": 0.9647058823529412,
+        "precision": 1.0,
+        "recall_sensitivity": 0.90625,
+        "specificity": 1.0,
+        "f1_score": 0.9508196721311475,
+        "roc_auc": 0.9964622641509434,
+        "pr_auc": 0.9950657894736842,
+        "mcc": 0.926121424467193,
+        "true_negative": 53,
+        "false_positive": 0,
+        "false_negative": 3,
+        "true_positive": 29
+    },
+    {
+        "model": "SVM",
+        "accuracy": 0.9529411764705882,
+        "precision": 1.0,
+        "recall_sensitivity": 0.875,
+        "specificity": 1.0,
+        "f1_score": 0.9333333333333333,
+        "roc_auc": 0.995872641509434,
+        "pr_auc": 0.9943910256410257,
+        "mcc": 0.9019958376999697,
+        "true_negative": 53,
+        "false_positive": 0,
+        "false_negative": 4,
+        "true_positive": 28
+    },
+    {
+        "model": "Random Forest",
+        "accuracy": 0.9647058823529412,
+        "precision": 1.0,
+        "recall_sensitivity": 0.90625,
+        "specificity": 1.0,
+        "f1_score": 0.9508196721311475,
+        "roc_auc": 0.9955778301886793,
+        "pr_auc": 0.9929563492063492,
+        "mcc": 0.926121424467193,
+        "true_negative": 53,
+        "false_positive": 0,
+        "false_negative": 3,
+        "true_positive": 29
+    },
+    {
+        "model": "XGBoost",
+        "accuracy": 0.9647058823529412,
+        "precision": 1.0,
+        "recall_sensitivity": 0.90625,
+        "specificity": 1.0,
+        "f1_score": 0.9508196721311475,
+        "roc_auc": 0.991745283018868,
+        "pr_auc": 0.9904891304347826,
+        "mcc": 0.926121424467193,
+        "true_negative": 53,
+        "false_positive": 0,
+        "false_negative": 3,
+        "true_positive": 29
+    }
+]

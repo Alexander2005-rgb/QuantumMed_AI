@@ -1,0 +1,26 @@
+{
+    "experiment": "Cardiovascular VQC",
+    "feature_map": "ZZFeatureMap",
+    "feature_map_repetitions": 2,
+    "ansatz": "RealAmplitudes",
+    "ansatz_repetitions": 2,
+    "entanglement": "linear",
+    "optimizer": "COBYLA",
+    "maxiter": 100,
+    "shots": 1024,
+    "seed": 42,
+    "execution": "StatevectorSampler",
+    "feature_columns": [
+        "q_feature_0",
+        "q_feature_1",
+        "q_feature_2",
+        "q_feature_3"
+    ],
+    "train_subset_sha256": "8b58aec968e9fffc0d3cad6c3fbce6eb12bbdcd6a73625166a22bb41b1c9719e",
+    "validation_subset_sha256": "0216fd5c290555ca4d2e726d51f7f8d6b411596ac9d1726f49895d456cc7c734",
+    "qiskit_version": "2.6.2",
+    "qml_version": "0.9.1",
+    "matched_qsvm_subsets": true,
+    "test_set_used": false,
+    "research_only": true
+}

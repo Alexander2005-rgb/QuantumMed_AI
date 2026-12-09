@@ -1,0 +1,44 @@
+{
+    "QSVM": {
+        "accuracy": 0.8,
+        "precision": 0.8181818181818182,
+        "sensitivity": 0.6,
+        "specificity": 0.92,
+        "f1_score": 0.6923076923076923,
+        "mcc": 0.5637981363555521,
+        "roc_auc": null,
+        "average_precision": null,
+        "tn": 23,
+        "fp": 2,
+        "fn": 6,
+        "tp": 9
+    },
+    "VQC": {
+        "accuracy": 0.55,
+        "precision": 0.42105263157894735,
+        "sensitivity": 0.5333333333333333,
+        "specificity": 0.56,
+        "f1_score": 0.47058823529411764,
+        "mcc": 0.09048278567177281,
+        "roc_auc": 0.664,
+        "average_precision": 0.6082348820791534,
+        "tn": 14,
+        "fp": 11,
+        "fn": 7,
+        "tp": 8
+    },
+    "PennyLane QNN": {
+        "accuracy": 0.95,
+        "precision": 1.0,
+        "sensitivity": 0.8666666666666667,
+        "specificity": 1.0,
+        "f1_score": 0.9285714285714286,
+        "mcc": 0.8958064164776166,
+        "roc_auc": 0.9946666666666667,
+        "average_precision": 0.9921568627450981,
+        "tn": 25,
+        "fp": 0,
+        "fn": 2,
+        "tp": 13
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "experiment": "Cardiovascular QSVM",
+    "num_qubits": 4,
+    "feature_map": "ZZFeatureMap",
+    "repetitions": 2,
+    "entanglement": "linear",
+    "execution": "Exact statevector simulation",
+    "shots": null,
+    "feature_columns": [
+        "q_feature_0",
+        "q_feature_1",
+        "q_feature_2",
+        "q_feature_3"
+    ],
+    "train_samples": 200,
+    "validation_samples": 100,
+    "sampling": "Stratified",
+    "random_seed": 42,
+    "train_kernel_shape": [
+        200,
+        200
+    ],
+    "validation_kernel_shape": [
+        100,
+        200
+    ],
+    "matched_classical_baseline": true,
+    "test_set_used": false,
+    "research_only": true
+}

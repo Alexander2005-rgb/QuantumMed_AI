@@ -1,0 +1,16 @@
+{
+    "model": "PennyLane Hybrid QNN",
+    "accuracy": 0.95,
+    "precision": 1.0,
+    "sensitivity": 0.8666666666666667,
+    "specificity": 1.0,
+    "f1_score": 0.9285714285714286,
+    "roc_auc": 0.9946666666666667,
+    "training_time_seconds": 4.710831100001087,
+    "best_epoch": 20,
+    "best_validation_loss": 0.2605359792709351,
+    "num_qubits": 4,
+    "num_layers": 2,
+    "train_samples": 80,
+    "validation_samples": 40
+}

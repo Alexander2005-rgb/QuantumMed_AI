@@ -1,0 +1,201 @@
+{
+    "configuration": "full_assessment",
+    "raw_feature_count": 32,
+    "raw_feature_order": [
+        "Age",
+        "Gender",
+        "Ethnicity",
+        "EducationLevel",
+        "BMI",
+        "Smoking",
+        "AlcoholConsumption",
+        "PhysicalActivity",
+        "DietQuality",
+        "SleepQuality",
+        "FamilyHistoryAlzheimers",
+        "CardiovascularDisease",
+        "Diabetes",
+        "Depression",
+        "HeadInjury",
+        "Hypertension",
+        "SystolicBP",
+        "DiastolicBP",
+        "CholesterolTotal",
+        "CholesterolLDL",
+        "CholesterolHDL",
+        "CholesterolTriglycerides",
+        "MMSE",
+        "FunctionalAssessment",
+        "MemoryComplaints",
+        "BehavioralProblems",
+        "ADL",
+        "Confusion",
+        "Disorientation",
+        "PersonalityChanges",
+        "DifficultyCompletingTasks",
+        "Forgetfulness"
+    ],
+    "classical_feature_count": 38,
+    "classical_feature_order": [
+        "numeric__Age",
+        "numeric__BMI",
+        "numeric__AlcoholConsumption",
+        "numeric__PhysicalActivity",
+        "numeric__DietQuality",
+        "numeric__SleepQuality",
+        "numeric__SystolicBP",
+        "numeric__DiastolicBP",
+        "numeric__CholesterolTotal",
+        "numeric__CholesterolLDL",
+        "numeric__CholesterolHDL",
+        "numeric__CholesterolTriglycerides",
+        "numeric__MMSE",
+        "numeric__FunctionalAssessment",
+        "numeric__ADL",
+        "binary__Gender",
+        "binary__Smoking",
+        "binary__FamilyHistoryAlzheimers",
+        "binary__CardiovascularDisease",
+        "binary__Diabetes",
+        "binary__Depression",
+        "binary__HeadInjury",
+        "binary__Hypertension",
+        "binary__MemoryComplaints",
+        "binary__BehavioralProblems",
+        "binary__Confusion",
+        "binary__Disorientation",
+        "binary__PersonalityChanges",
+        "binary__DifficultyCompletingTasks",
+        "binary__Forgetfulness",
+        "categorical__Ethnicity_0.0",
+        "categorical__Ethnicity_1.0",
+        "categorical__Ethnicity_2.0",
+        "categorical__Ethnicity_3.0",
+        "categorical__EducationLevel_0.0",
+        "categorical__EducationLevel_1.0",
+        "categorical__EducationLevel_2.0",
+        "categorical__EducationLevel_3.0"
+    ],
+    "feature_groups": {
+        "numeric": [
+            "Age",
+            "BMI",
+            "AlcoholConsumption",
+            "PhysicalActivity",
+            "DietQuality",
+            "SleepQuality",
+            "SystolicBP",
+            "DiastolicBP",
+            "CholesterolTotal",
+            "CholesterolLDL",
+            "CholesterolHDL",
+            "CholesterolTriglycerides",
+            "MMSE",
+            "FunctionalAssessment",
+            "ADL"
+        ],
+        "binary": [
+            "Gender",
+            "Smoking",
+            "FamilyHistoryAlzheimers",
+            "CardiovascularDisease",
+            "Diabetes",
+            "Depression",
+            "HeadInjury",
+            "Hypertension",
+            "MemoryComplaints",
+            "BehavioralProblems",
+            "Confusion",
+            "Disorientation",
+            "PersonalityChanges",
+            "DifficultyCompletingTasks",
+            "Forgetfulness"
+        ],
+        "categorical": [
+            "Ethnicity",
+            "EducationLevel"
+        ]
+    },
+    "quantum_feature_count": 4,
+    "quantum_feature_order": [
+        "q_feature_0",
+        "q_feature_1",
+        "q_feature_2",
+        "q_feature_3"
+    ],
+    "pca_explained_variance_ratio": [
+        0.06756321948091717,
+        0.06051543626415845,
+        0.059959091624812694,
+        0.05919556414822644
+    ],
+    "total_explained_variance": 0.24723331151811476,
+    "angle_range": [
+        0.0,
+        3.141592653589793
+    ],
+    "angle_clipping": true,
+    "training_invalid_values_masked": 286,
+    "datasets": {
+        "train": {
+            "records": 1504,
+            "classical": {
+                "path": "datasets/processed/alzheimers/classical/full_assessment/alzheimers_train.csv",
+                "sha256": "2beb6688be8ee53d5c76fce0c5347301ef0fbf25122b0273b99f9f67f9bc283f"
+            },
+            "quantum": {
+                "path": "datasets/processed/alzheimers/quantum/full_assessment/alzheimers_train_quantum.csv",
+                "sha256": "ebee503722b0e6d0a98f0448e979e51189a45e4111e1cfb4709fe883a23fc3a9"
+            },
+            "original": {
+                "path": "datasets/processed/alzheimers/original/full_assessment/alzheimers_train_original.csv",
+                "sha256": "d153127589fa74432e77cd4e607672edc7e1b95c6a815d7e10c0dbbd876c5128"
+            }
+        },
+        "validation": {
+            "records": 322,
+            "classical": {
+                "path": "datasets/processed/alzheimers/classical/full_assessment/alzheimers_validation.csv",
+                "sha256": "dd46e5a1b34207867716d5240e6febaa1c12a7604c35071a7534fc934028627a"
+            },
+            "quantum": {
+                "path": "datasets/processed/alzheimers/quantum/full_assessment/alzheimers_validation_quantum.csv",
+                "sha256": "e012abafa4e95404d6e6e31710afa3b9018f472cd737c322c277f8b4744d7593"
+            },
+            "original": {
+                "path": "datasets/processed/alzheimers/original/full_assessment/alzheimers_validation_original.csv",
+                "sha256": "e8951f40c6920bf5677d80e48be69a6d45e41387e6653059d78e82be9a284846"
+            }
+        },
+        "test": {
+            "records": 323,
+            "classical": {
+                "path": "datasets/processed/alzheimers/classical/full_assessment/alzheimers_test.csv",
+                "sha256": "0dace091f807434b88bf17bd8df6030e60b3deb72eb0e22dd7317628fc0c02db"
+            },
+            "quantum": {
+                "path": "datasets/processed/alzheimers/quantum/full_assessment/alzheimers_test_quantum.csv",
+                "sha256": "5c06860f96c36f3203ca6b0da88cd900d4562bd86171bf5440eb39667df5f19d"
+            }
+        }
+    },
+    "artefacts": {
+        "preprocessor": {
+            "path": "artifacts/alzheimers/preprocessors/full_assessment/alzheimers_preprocessor.joblib",
+            "sha256": "6fd3a1549f4046fb698828c8ea6a984a3338be19264b03fd1c0bd51367c3dea0"
+        },
+        "pca": {
+            "path": "artifacts/alzheimers/preprocessors/full_assessment/alzheimers_pca.joblib",
+            "sha256": "275914e4857eadb43add78e9aa9e793cec16b4b9f45ca42e43db1a201e08c932"
+        },
+        "angle_scaler": {
+            "path": "artifacts/alzheimers/preprocessors/full_assessment/alzheimers_angle_scaler.joblib",
+            "sha256": "e16e4d5e93bdd324d70101c48f47794d1edcdff921a976de4c0b0a17a5cfe067"
+        }
+    },
+    "preprocessing_fitted_on": "train",
+    "pca_fitted_on": "train",
+    "angle_scaler_fitted_on": "train",
+    "test_status": "Transformed only; reserved for final model evaluation",
+    "research_only": true
+}

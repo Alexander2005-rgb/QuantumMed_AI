@@ -1,0 +1,74 @@
+{
+  "configuration": "reduced_screening",
+  "model": "classical_dnn",
+  "architecture": "input-32-16-8-4-4-8-1",
+  "feature_columns": [
+    "numeric__Age",
+    "numeric__BMI",
+    "numeric__AlcoholConsumption",
+    "numeric__PhysicalActivity",
+    "numeric__DietQuality",
+    "numeric__SleepQuality",
+    "numeric__SystolicBP",
+    "numeric__DiastolicBP",
+    "numeric__CholesterolTotal",
+    "numeric__CholesterolLDL",
+    "numeric__CholesterolHDL",
+    "numeric__CholesterolTriglycerides",
+    "binary__Gender",
+    "binary__Smoking",
+    "binary__FamilyHistoryAlzheimers",
+    "binary__CardiovascularDisease",
+    "binary__Diabetes",
+    "binary__Depression",
+    "binary__HeadInjury",
+    "binary__Hypertension",
+    "categorical__Ethnicity_0.0",
+    "categorical__Ethnicity_1.0",
+    "categorical__Ethnicity_2.0",
+    "categorical__Ethnicity_3.0",
+    "categorical__EducationLevel_0.0",
+    "categorical__EducationLevel_1.0",
+    "categorical__EducationLevel_2.0",
+    "categorical__EducationLevel_3.0"
+  ],
+  "checkpoint": {
+    "path": "artifacts/alzheimers/classical_models/reduced_screening/classical_dnn_best.pth",
+    "sha256": "529752149882ba8ddd4d8041ce7d17e263c064832b9dfc8eaedb9fd381da54bf"
+  },
+  "preprocessor": {
+    "path": "artifacts/alzheimers/preprocessors/reduced_screening/alzheimers_preprocessor.joblib",
+    "sha256": "813639cbea305ef9bd3b2910218386f1568e5ef4db978e0897aa5e0c53f5190a"
+  },
+  "train_dataset": {
+    "path": "datasets/processed/alzheimers/classical/reduced_screening/alzheimers_train.csv",
+    "sha256": "5b76508e1799bd5516b11e67095ad2c27eb3383cfb1e645a8863439ec22f71b2"
+  },
+  "validation_dataset": {
+    "path": "datasets/processed/alzheimers/classical/reduced_screening/alzheimers_validation.csv",
+    "sha256": "e849eb4967808a52a207e4c5ed52e73d1c38d1f83cd00f091222eaa6b32981e8"
+  },
+  "seed": 42,
+  "batch_size": 32,
+  "max_epochs": 100,
+  "patience": 10,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "BCEWithLogitsLoss",
+  "selection_criterion": "minimum validation loss",
+  "threshold": 0.5,
+  "device": "cpu",
+  "cpu_threads": 2,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "versions": {
+    "torch": "2.15.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "training_source_sha256": "92050bd9defd20394d5fdb3749b0214269ee1d61865ec24c4a0ea9649b23cdd7",
+  "architecture_source_sha256": "7bd09fd3fb70b056f57843c86fb96240d0c5ddaaf254a606cf11de62b1c5b411",
+  "test_set_used": false,
+  "research_only": true
+}

@@ -1,0 +1,17 @@
+0: ─╭AngleEmbedding(M0)─╭StronglyEntanglingLayers(M1)─┤  <Z>
+1: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤  <Z>
+2: ─├AngleEmbedding(M0)─├StronglyEntanglingLayers(M1)─┤  <Z>
+3: ─╰AngleEmbedding(M0)─╰StronglyEntanglingLayers(M1)─┤  <Z>
+
+M0 = 
+tensor([0., 0., 0., 0.])
+M1 = 
+tensor([[[ 0.8477,  0.1386,  0.7709],
+         [-0.7471, -0.6409, -0.7144],
+         [ 0.9298, -0.0759,  0.5903],
+         [-0.9275,  1.5478,  0.2280]],
+
+        [[-0.5614,  0.3757,  0.0138],
+         [ 1.2787, -0.6001, -0.0411],
+         [ 0.0443,  1.0798,  0.0461],
+         [-1.0004,  0.0766,  0.0827]]])

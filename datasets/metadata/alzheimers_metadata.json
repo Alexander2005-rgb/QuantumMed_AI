@@ -1,0 +1,300 @@
+{
+    "project": "QuantumMed AI",
+    "disease": "alzheimers",
+    "dataset": "Alzheimer's Disease Dataset",
+    "dataset_author": "Rabie El Kharoua",
+    "dataset_year": 2024,
+    "dataset_type": "synthetic_tabular",
+    "dataset_source": "https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset",
+    "dataset_license": "YOUR_CONFIRMED_LICENSE",
+    "dataset_sha256": "66f51dbb5f00a4bf6ed1f631e72ec15e4a8e97dc223c10f78c1febec95a2be07",
+    "dataset_path": "datasets\\raw\\alzheimers\\alzheimers_disease_data.csv",
+    "created_at": "2026-11-30T09:39:24.083753+00:00",
+    "total_records": 2149,
+    "total_columns": 35,
+    "target": "Diagnosis",
+    "target_mapping": {
+        "0": "Negative diagnosis label",
+        "1": "Positive diagnosis label"
+    },
+    "excluded_columns": [
+        "PatientID",
+        "DoctorInCharge"
+    ],
+    "feature_configurations": {
+        "full_assessment": [
+            "Age",
+            "Gender",
+            "Ethnicity",
+            "EducationLevel",
+            "BMI",
+            "Smoking",
+            "AlcoholConsumption",
+            "PhysicalActivity",
+            "DietQuality",
+            "SleepQuality",
+            "FamilyHistoryAlzheimers",
+            "CardiovascularDisease",
+            "Diabetes",
+            "Depression",
+            "HeadInjury",
+            "Hypertension",
+            "SystolicBP",
+            "DiastolicBP",
+            "CholesterolTotal",
+            "CholesterolLDL",
+            "CholesterolHDL",
+            "CholesterolTriglycerides",
+            "MMSE",
+            "FunctionalAssessment",
+            "MemoryComplaints",
+            "BehavioralProblems",
+            "ADL",
+            "Confusion",
+            "Disorientation",
+            "PersonalityChanges",
+            "DifficultyCompletingTasks",
+            "Forgetfulness"
+        ],
+        "reduced_screening": [
+            "Age",
+            "Gender",
+            "Ethnicity",
+            "EducationLevel",
+            "BMI",
+            "Smoking",
+            "AlcoholConsumption",
+            "PhysicalActivity",
+            "DietQuality",
+            "SleepQuality",
+            "FamilyHistoryAlzheimers",
+            "CardiovascularDisease",
+            "Diabetes",
+            "Depression",
+            "HeadInjury",
+            "Hypertension",
+            "SystolicBP",
+            "DiastolicBP",
+            "CholesterolTotal",
+            "CholesterolLDL",
+            "CholesterolHDL",
+            "CholesterolTriglycerides"
+        ]
+    },
+    "full_feature_count": 32,
+    "reduced_feature_count": 22,
+    "continuous_features": [
+        "Age",
+        "BMI",
+        "AlcoholConsumption",
+        "PhysicalActivity",
+        "DietQuality",
+        "SleepQuality",
+        "SystolicBP",
+        "DiastolicBP",
+        "CholesterolTotal",
+        "CholesterolLDL",
+        "CholesterolHDL",
+        "CholesterolTriglycerides",
+        "MMSE",
+        "FunctionalAssessment",
+        "ADL"
+    ],
+    "categorical_features": [
+        "Gender",
+        "Smoking",
+        "FamilyHistoryAlzheimers",
+        "CardiovascularDisease",
+        "Diabetes",
+        "Depression",
+        "HeadInjury",
+        "Hypertension",
+        "MemoryComplaints",
+        "BehavioralProblems",
+        "Confusion",
+        "Disorientation",
+        "PersonalityChanges",
+        "DifficultyCompletingTasks",
+        "Forgetfulness",
+        "Ethnicity",
+        "EducationLevel"
+    ],
+    "numeric_ranges": {
+        "Age": [
+            60,
+            90
+        ],
+        "BMI": [
+            15,
+            40
+        ],
+        "AlcoholConsumption": [
+            0,
+            20
+        ],
+        "PhysicalActivity": [
+            0,
+            10
+        ],
+        "DietQuality": [
+            0,
+            10
+        ],
+        "SleepQuality": [
+            4,
+            10
+        ],
+        "SystolicBP": [
+            90,
+            180
+        ],
+        "DiastolicBP": [
+            60,
+            120
+        ],
+        "CholesterolTotal": [
+            150,
+            300
+        ],
+        "CholesterolLDL": [
+            50,
+            200
+        ],
+        "CholesterolHDL": [
+            20,
+            100
+        ],
+        "CholesterolTriglycerides": [
+            50,
+            400
+        ],
+        "MMSE": [
+            0,
+            30
+        ],
+        "FunctionalAssessment": [
+            0,
+            10
+        ],
+        "ADL": [
+            0,
+            10
+        ]
+    },
+    "category_codes": {
+        "Gender": [
+            0,
+            1
+        ],
+        "Smoking": [
+            0,
+            1
+        ],
+        "FamilyHistoryAlzheimers": [
+            0,
+            1
+        ],
+        "CardiovascularDisease": [
+            0,
+            1
+        ],
+        "Diabetes": [
+            0,
+            1
+        ],
+        "Depression": [
+            0,
+            1
+        ],
+        "HeadInjury": [
+            0,
+            1
+        ],
+        "Hypertension": [
+            0,
+            1
+        ],
+        "MemoryComplaints": [
+            0,
+            1
+        ],
+        "BehavioralProblems": [
+            0,
+            1
+        ],
+        "Confusion": [
+            0,
+            1
+        ],
+        "Disorientation": [
+            0,
+            1
+        ],
+        "PersonalityChanges": [
+            0,
+            1
+        ],
+        "DifficultyCompletingTasks": [
+            0,
+            1
+        ],
+        "Forgetfulness": [
+            0,
+            1
+        ],
+        "Ethnicity": [
+            0,
+            1,
+            2,
+            3
+        ],
+        "EducationLevel": [
+            0,
+            1,
+            2,
+            3
+        ]
+    },
+    "potentially_diagnosis_related_features": [
+        "MMSE",
+        "FunctionalAssessment",
+        "MemoryComplaints",
+        "BehavioralProblems",
+        "ADL",
+        "Confusion",
+        "Disorientation",
+        "PersonalityChanges",
+        "DifficultyCompletingTasks",
+        "Forgetfulness"
+    ],
+    "random_seed": 42,
+    "split_file": "datasets\\metadata\\alzheimers_split_indices.json",
+    "split_file_sha256": "0ae3d46b8822e039ba69a096056ae52a63d98c092569ceced79d2d1ab890dcd8",
+    "samples": {
+        "train": 1504,
+        "validation": 322,
+        "test": 323
+    },
+    "training_class_distribution": {
+        "0": 972,
+        "1": 532
+    },
+    "dataset_integrity": {
+        "total_records": 2149,
+        "total_columns": 35,
+        "missing_patient_ids": 0,
+        "duplicate_patient_ids": 0,
+        "duplicate_complete_rows": 0,
+        "duplicate_full_feature_rows": 0,
+        "duplicate_reduced_feature_rows": 0,
+        "invalid_numeric_entries": 0,
+        "infinite_values": 0
+    },
+    "training_missing_values": 0,
+    "training_range_violations": 143,
+    "eda_partition": "train",
+    "test_set_status": "reserved",
+    "preprocessing_fitted": false,
+    "model_training_completed": false,
+    "research_only": true
+}

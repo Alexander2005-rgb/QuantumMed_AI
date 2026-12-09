@@ -1,0 +1,171 @@
+{
+    "configuration": "reduced_screening",
+    "raw_feature_count": 22,
+    "raw_feature_order": [
+        "Age",
+        "Gender",
+        "Ethnicity",
+        "EducationLevel",
+        "BMI",
+        "Smoking",
+        "AlcoholConsumption",
+        "PhysicalActivity",
+        "DietQuality",
+        "SleepQuality",
+        "FamilyHistoryAlzheimers",
+        "CardiovascularDisease",
+        "Diabetes",
+        "Depression",
+        "HeadInjury",
+        "Hypertension",
+        "SystolicBP",
+        "DiastolicBP",
+        "CholesterolTotal",
+        "CholesterolLDL",
+        "CholesterolHDL",
+        "CholesterolTriglycerides"
+    ],
+    "classical_feature_count": 28,
+    "classical_feature_order": [
+        "numeric__Age",
+        "numeric__BMI",
+        "numeric__AlcoholConsumption",
+        "numeric__PhysicalActivity",
+        "numeric__DietQuality",
+        "numeric__SleepQuality",
+        "numeric__SystolicBP",
+        "numeric__DiastolicBP",
+        "numeric__CholesterolTotal",
+        "numeric__CholesterolLDL",
+        "numeric__CholesterolHDL",
+        "numeric__CholesterolTriglycerides",
+        "binary__Gender",
+        "binary__Smoking",
+        "binary__FamilyHistoryAlzheimers",
+        "binary__CardiovascularDisease",
+        "binary__Diabetes",
+        "binary__Depression",
+        "binary__HeadInjury",
+        "binary__Hypertension",
+        "categorical__Ethnicity_0.0",
+        "categorical__Ethnicity_1.0",
+        "categorical__Ethnicity_2.0",
+        "categorical__Ethnicity_3.0",
+        "categorical__EducationLevel_0.0",
+        "categorical__EducationLevel_1.0",
+        "categorical__EducationLevel_2.0",
+        "categorical__EducationLevel_3.0"
+    ],
+    "feature_groups": {
+        "numeric": [
+            "Age",
+            "BMI",
+            "AlcoholConsumption",
+            "PhysicalActivity",
+            "DietQuality",
+            "SleepQuality",
+            "SystolicBP",
+            "DiastolicBP",
+            "CholesterolTotal",
+            "CholesterolLDL",
+            "CholesterolHDL",
+            "CholesterolTriglycerides"
+        ],
+        "binary": [
+            "Gender",
+            "Smoking",
+            "FamilyHistoryAlzheimers",
+            "CardiovascularDisease",
+            "Diabetes",
+            "Depression",
+            "HeadInjury",
+            "Hypertension"
+        ],
+        "categorical": [
+            "Ethnicity",
+            "EducationLevel"
+        ]
+    },
+    "quantum_feature_count": 4,
+    "quantum_feature_order": [
+        "q_feature_0",
+        "q_feature_1",
+        "q_feature_2",
+        "q_feature_3"
+    ],
+    "pca_explained_variance_ratio": [
+        0.08437000987671771,
+        0.07636952407216487,
+        0.07503655672609075,
+        0.07293501451201316
+    ],
+    "total_explained_variance": 0.30871110518698647,
+    "angle_range": [
+        0.0,
+        3.141592653589793
+    ],
+    "angle_clipping": true,
+    "training_invalid_values_masked": 286,
+    "datasets": {
+        "train": {
+            "records": 1504,
+            "classical": {
+                "path": "datasets/processed/alzheimers/classical/reduced_screening/alzheimers_train.csv",
+                "sha256": "5b76508e1799bd5516b11e67095ad2c27eb3383cfb1e645a8863439ec22f71b2"
+            },
+            "quantum": {
+                "path": "datasets/processed/alzheimers/quantum/reduced_screening/alzheimers_train_quantum.csv",
+                "sha256": "921ab4075adc2f385cb4054e33ad69aaad17af598a53e660b9dba6adeb817f59"
+            },
+            "original": {
+                "path": "datasets/processed/alzheimers/original/reduced_screening/alzheimers_train_original.csv",
+                "sha256": "af6824740a6268418982c45de7be4211761fc0214b91944e225eede2d3336d73"
+            }
+        },
+        "validation": {
+            "records": 322,
+            "classical": {
+                "path": "datasets/processed/alzheimers/classical/reduced_screening/alzheimers_validation.csv",
+                "sha256": "e849eb4967808a52a207e4c5ed52e73d1c38d1f83cd00f091222eaa6b32981e8"
+            },
+            "quantum": {
+                "path": "datasets/processed/alzheimers/quantum/reduced_screening/alzheimers_validation_quantum.csv",
+                "sha256": "a2326e0be9f6fac1d1ac45c5ff78b016ec19ef3e12b118d3caf60d0334fccb91"
+            },
+            "original": {
+                "path": "datasets/processed/alzheimers/original/reduced_screening/alzheimers_validation_original.csv",
+                "sha256": "c3f1eceb6e7511894e1f20da3f12853f92d815f536db3186c5771b65b63cf137"
+            }
+        },
+        "test": {
+            "records": 323,
+            "classical": {
+                "path": "datasets/processed/alzheimers/classical/reduced_screening/alzheimers_test.csv",
+                "sha256": "5ddad2564cf47e755948e287b30d4c2f1b86268902c122d62aaf6e071ce54a56"
+            },
+            "quantum": {
+                "path": "datasets/processed/alzheimers/quantum/reduced_screening/alzheimers_test_quantum.csv",
+                "sha256": "c2eb5904c7772a1b258726b3a82283059ff23b42b15c1e1ff4212a815c596642"
+            }
+        }
+    },
+    "artefacts": {
+        "preprocessor": {
+            "path": "artifacts/alzheimers/preprocessors/reduced_screening/alzheimers_preprocessor.joblib",
+            "sha256": "813639cbea305ef9bd3b2910218386f1568e5ef4db978e0897aa5e0c53f5190a"
+        },
+        "pca": {
+            "path": "artifacts/alzheimers/preprocessors/reduced_screening/alzheimers_pca.joblib",
+            "sha256": "777269a7de55cdf70b64077af1875b145131982c2236e489d8d7ca8a2b520377"
+        },
+        "angle_scaler": {
+            "path": "artifacts/alzheimers/preprocessors/reduced_screening/alzheimers_angle_scaler.joblib",
+            "sha256": "b860a885a697008f51e8ddc5a3f7e734e55c0aaa256d8100ac01953a9849059b"
+        }
+    },
+    "preprocessing_fitted_on": "train",
+    "pca_fitted_on": "train",
+    "angle_scaler_fitted_on": "train",
+    "test_status": "Transformed only; reserved for final model evaluation",
+    "research_only": true
+}

@@ -1,0 +1,34 @@
+feature,check_type,expected,invalid_count
+Age,numeric_range,60 to 90,0
+BMI,numeric_range,15 to 40,0
+AlcoholConsumption,numeric_range,0 to 20,0
+PhysicalActivity,numeric_range,0 to 10,0
+DietQuality,numeric_range,0 to 10,0
+SleepQuality,numeric_range,4 to 10,0
+SystolicBP,numeric_range,90 to 180,0
+DiastolicBP,numeric_range,60 to 120,0
+CholesterolTotal,numeric_range,150 to 300,0
+CholesterolLDL,numeric_range,50 to 200,0
+CholesterolHDL,numeric_range,20 to 100,0
+CholesterolTriglycerides,numeric_range,50 to 400,0
+MMSE,numeric_range,0 to 30,0
+FunctionalAssessment,numeric_range,0 to 10,0
+ADL,numeric_range,0 to 10,0
+Gender,category_code,"[0, 1]",0
+Smoking,category_code,"[0, 1]",0
+FamilyHistoryAlzheimers,category_code,"[0, 1]",0
+CardiovascularDisease,category_code,"[0, 1]",0
+Diabetes,category_code,"[0, 1]",0
+Depression,category_code,"[0, 1]",0
+HeadInjury,category_code,"[0, 1]",0
+Hypertension,category_code,"[0, 1]",0
+MemoryComplaints,category_code,"[0, 1]",0
+BehavioralProblems,category_code,"[0, 1]",0
+Confusion,category_code,"[0, 1]",0
+Disorientation,category_code,"[0, 1]",0
+PersonalityChanges,category_code,"[0, 1]",0
+DifficultyCompletingTasks,category_code,"[0, 1]",0
+Forgetfulness,category_code,"[0, 1]",0
+Ethnicity,category_code,"[0, 1, 2, 3]",0
+EducationLevel,category_code,"[0, 1, 2, 3]",0
+BloodPressure,cross_feature_consistency,SystolicBP > DiastolicBP,143

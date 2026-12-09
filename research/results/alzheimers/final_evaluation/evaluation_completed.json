@@ -1,0 +1,184 @@
+{
+  "status": "completed",
+  "completed_at": "2026-11-30T16:25:17.077240+00:00",
+  "bundle_sha256": "1aca441346be49d4b4723030e10a9a0b4b32640eeb997dc15da5856e32b1453a",
+  "bootstrap_resamples": 2000,
+  "files": [
+    {
+      "path": "research/results/alzheimers/final_evaluation/evaluation_started.json",
+      "sha256": "b527c02168304f84dfc479a742e8f3cfd82e29cc8bd02d9244e30ba89ac22aae"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/final_model_comparison.csv",
+      "sha256": "d65be7583c5b723398638e453dba846b71452d0d0be3a41d66c66568340a01b5"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/final_research_report.md",
+      "sha256": "b2752c5e145c0b0d499d5ad2e7055d975c083252fd0264fe23f3ab99d108bfa6"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/bootstrap_results.csv",
+      "sha256": "823b2af951ed8858273ba5366ddd1b3c3ff9852356346e3ed71f09712cd8d2d8"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/calibration_points.csv",
+      "sha256": "017240582dac5b467a9d33bb6a086f38f6fa8b00ec8b88106ed7512bbf958356"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/confidence_intervals.csv",
+      "sha256": "1b105ddac1794e6446a33009dcc4bbe8e1bc96951422231c5433d7c90eba4981"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/bootstrap_roc_auc.png",
+      "sha256": "e4151e689a3f73627b56acdcc16f5ddd019ab564bcdd3ea3207fe25e0401c78f"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/bootstrap_roc_auc.svg",
+      "sha256": "5f6561c606a2b577a34ae49c6536823c1a6dc9aff8df80aa6cc41c4407379ece"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/calibration_curve.png",
+      "sha256": "6da7c6b87480ebb3cbefa2372339ee72df0ae2e4bf784f86a3d1a877f77404fe"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/calibration_curve.svg",
+      "sha256": "1030af6645ddabea79988a9e0bc1938d8a36c286dff3efab1ff97f6717a0196f"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/confidence_intervals.png",
+      "sha256": "eb825ca6a2232a71900163aa0e0b4ed1b61dc4a06f7750719ec8db2bc9eba836"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/confidence_intervals.svg",
+      "sha256": "abb6ae5431042780af9c9a10211765f1e660c6534a527bdefbd4d300c9d60716"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/confusion_matrix.png",
+      "sha256": "ea498561cf69f7d1e9cecbae094c11ec9d6742cc91ee277b3187254bb6ef82b5"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/confusion_matrix.svg",
+      "sha256": "cb8fc11ff0ee20b210ceee2ca36f6a2099e73351797545f4eab7921f251ded70"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/precision_recall_curve.png",
+      "sha256": "878f3a1b288f3b6b05cd11dced24b6ff77468f3953443a519b6961604924da34"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/precision_recall_curve.svg",
+      "sha256": "1f58cc35b6d39814659e7d34c23fcdced35bd62c18b39c1d891e47bb6072a9e9"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/roc_curve.png",
+      "sha256": "9c0128b81e8d741801eaba39866974fa00f3f3dbaf01bb90a929fedd5874ea83"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/roc_curve.svg",
+      "sha256": "338dfd0ca8155870723bc4016261ef655821de6e6196f8175292d65dbc747fde"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/validation_vs_test.png",
+      "sha256": "80df9092edae65baef42925648de02da572a799d15a6b14ee63262f8531b26b4"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/figures/validation_vs_test.svg",
+      "sha256": "8bc6382f08c00bb0f315204830800463b866fd6ab8c357e024b30d0366862b98"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/test_metrics.json",
+      "sha256": "f52fb04270a60a22d3fdc42a09ee5baf599f8a69ae110b4605aef71fd1798e7a"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/test_predictions.csv",
+      "sha256": "08605a9e2e062f5a34abae24332fe6e09ad7b39a8cae56ae364e5cb3dd871eb5"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/full_assessment/validation_vs_test.csv",
+      "sha256": "0971a8f5fb5443408bcf66063bbda27bfd7c1d866c6eafc2e18d912fe115c859"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/paired_configuration_differences.csv",
+      "sha256": "4942062a0cd820d5b07a1dc1ee196b5eaa53ce84256834e81169b4c8f65e171e"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/bootstrap_results.csv",
+      "sha256": "576614f4364eecec85b1d42ac8ac425667fed4984bcb76a4ad33cf5922eac3fe"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/calibration_points.csv",
+      "sha256": "06aeda745e9c9c6c02e0da0e6ede636441fe4cd26279c0829aae1ca1cd846cda"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/confidence_intervals.csv",
+      "sha256": "01631c14c2ee12d9c21fc92dfa57e9fd8f4f5cb48427c0c7da90f3c934a78d8a"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/bootstrap_roc_auc.png",
+      "sha256": "4475175a5647979f8b502601960aeb1114eb23ec2c0d88c0a771cc8e568d1989"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/bootstrap_roc_auc.svg",
+      "sha256": "a3787dbff198b33e1841ee546dec554ba54371dbc8483e753c09b8ee31175818"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/calibration_curve.png",
+      "sha256": "ecbcdb6833f094ca278145210f9d7ec9fd73b6a0de08b3e023f1edbd83e08ee4"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/calibration_curve.svg",
+      "sha256": "6db5da7c74b22f9fe763b11a33436c45f9c4a6df8d2ec58abee6d9c7e3568b65"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/confidence_intervals.png",
+      "sha256": "5c4a8163736d6c13981c7ff3ce68ef6c7a06c10e83cac1a01ac2aed00ec28bf1"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/confidence_intervals.svg",
+      "sha256": "756624a5b3eec5996b61af28edf7b166c4dffb068c1008139460bb1f700dba08"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/confusion_matrix.png",
+      "sha256": "46ad4127d6a6da8054d2ae843180557b0b2027e86b4f27dfc2972482589cce05"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/confusion_matrix.svg",
+      "sha256": "03653fea56fa27b5194e3f6d855b318bfc78b52d4f34140baa0a537396a8f5b5"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/precision_recall_curve.png",
+      "sha256": "c1cc019038187e205bba4d2de5b9461f88ea73b497639ad9292b424ef59415aa"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/precision_recall_curve.svg",
+      "sha256": "df060758c238baba3315d17d94cc2c3560b7aca308f2618bc67d59fe29ad5bd0"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/roc_curve.png",
+      "sha256": "4bb76e4f522afdbfcc2b5f27aeaf19669b3488b4e1084045584bdf21793f3cee"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/roc_curve.svg",
+      "sha256": "f949ff7528663f5ad16185cde36cbb5080f59b1e03d392576155b9e51d076b23"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/validation_vs_test.png",
+      "sha256": "74ac1fdf595d6a0de9483b230e45de19ee948c9e8464b116a0c63d42ee849501"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/figures/validation_vs_test.svg",
+      "sha256": "247032694ca10f6ac6652271d719c28b4cdf5143825f052a9c69d3369e5e088b"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/test_metrics.json",
+      "sha256": "cfe0ec8db941fd5ce98ceceee9f3bd1ee329767e7107c6d9924fa8a3c4928914"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/test_predictions.csv",
+      "sha256": "52043854e5ee9091465e247217c59d19656d2a9c877838acad71b7999f216c0a"
+    },
+    {
+      "path": "research/results/alzheimers/final_evaluation/reduced_screening/validation_vs_test.csv",
+      "sha256": "a68f45a29e7430563cb8c59446108512d84f0f8ce3e525848d5d9149fbcd3148"
+    }
+  ]
+}

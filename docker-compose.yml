@@ -1,0 +1,99 @@
+# ==============================================================
+# QuantumMed AI Multi-Service Architecture Compose Specification
+# Node.js Public API + Python ML Microservice + MongoDB
+# ==============================================================
+
+version: '3.8'
+
+services:
+  # 1. MongoDB Document Store
+  mongodb:
+    image: mongo:7.0
+    container_name: quantummed-mongodb
+    restart: unless-stopped
+    ports:
+      - '27017:27017'
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - quantummed-net
+    healthcheck:
+      test: ['CMD', 'mongosh', '--eval', 'db.adminCommand("ping")']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # 2. Python FastAPI ML Inference Microservice (Internal Only)
+  ml-service:
+    build:
+      context: .
+      dockerfile: backend/ml-service/Dockerfile
+    container_name: quantummed-ml-service
+    restart: unless-stopped
+    expose:
+      - '8000'
+    environment:
+      - INTERNAL_API_TOKEN=quantummed_internal_ml_service_token_sec_2026
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+      - ./datasets:/app/datasets:ro
+      - ./research:/app/research:ro
+    networks:
+      - quantummed-net
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:8000/internal/health']
+      interval: 15s
+      timeout: 10s
+      retries: 3
+
+  # 3. Node.js Express Public Backend API
+  node-api:
+    build:
+      context: ./backend/ml-service/node-api
+      dockerfile: Dockerfile
+    container_name: quantummed-node-api
+    restart: unless-stopped
+    ports:
+      - '5000:5000'
+    environment:
+      - PORT=5000
+      - NODE_ENV=production
+      - MONGO_URI=mongodb://mongodb:27017/quantummed_ai
+      - JWT_SECRET=quantummed_ai_super_secret_jwt_key_for_research_2026_dev_only
+      - JWT_EXPIRES_IN=7d
+      - ML_SERVICE_URL=http://ml-service:8000
+      - ML_SERVICE_TOKEN=quantummed_internal_ml_service_token_sec_2026
+      - ML_SERVICE_TIMEOUT_MS=60000
+      - CLIENT_URL=http://localhost:3000
+      - RATE_LIMIT_WINDOW_MS=900000
+      - RATE_LIMIT_MAX_REQUESTS=100
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      ml-service:
+        condition: service_healthy
+    networks:
+      - quantummed-net
+
+  # 4. React Frontend Client
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: quantummed-frontend
+    restart: unless-stopped
+    ports:
+      - '3000:3000'
+    depends_on:
+      - node-api
+    networks:
+      - quantummed-net
+
+networks:
+  quantummed-net:
+    driver: bridge
+
+volumes:
+  mongo_data:
+    driver: local

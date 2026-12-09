@@ -1,0 +1,60 @@
+{
+    "mode": "full",
+    "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+    ],
+    "epochs": 50,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "patience": 10,
+    "threshold": 0.5,
+    "device": "cpu",
+    "cpu_threads": 2,
+    "train_samples": 48003,
+    "validation_samples": 10287,
+    "feature_columns": [
+        "numeric__age_years",
+        "numeric__height",
+        "numeric__weight",
+        "numeric__ap_hi",
+        "numeric__ap_lo",
+        "categorical__gender_1",
+        "categorical__gender_2",
+        "categorical__cholesterol_1",
+        "categorical__cholesterol_2",
+        "categorical__cholesterol_3",
+        "categorical__gluc_1",
+        "categorical__gluc_2",
+        "categorical__gluc_3",
+        "binary__smoke",
+        "binary__alco",
+        "binary__active"
+    ],
+    "train_sha256": "f0d6a684c7a4607367d86be4508240df657c7d77abbdab4a8f8a5fded1aacf90",
+    "validation_sha256": "99b80445f626620db85cc8115284580aede1e19343c0745a55802f0113e5facc",
+    "source_hashes": {
+        "dnn": "4d99d547e12edcd75b3f4bee66c46cfb8b08faf97ebb7ccce5e26aad938792a8",
+        "hybrid": "de4a04c3aeea4fc48ca41be43debebf15d332a123ad2fb9e36902cb7d9102e83",
+        "qnn": "fbae3eaa55614728c2b34319d319d7eb16c09e46782f2b9068edbc7b47d1b977",
+        "benchmark_script": "09273906644d5e046126194508f1d390c7b95ebddfff7bac037dda34a272afaa"
+    },
+    "shared_classical_initialisation": true,
+    "matched_batch_order": true,
+    "deterministic_algorithms": true,
+    "python_version": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "versions": {
+        "torch": "2.15.0",
+        "pennylane": "0.45.1",
+        "numpy": "2.4.6",
+        "pandas": "3.1.1",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.17.1"
+    },
+    "test_set_used": false
+}

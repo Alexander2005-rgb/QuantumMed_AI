@@ -1,0 +1,69 @@
+{
+    "experiment": "WDBC final held-out evaluation",
+    "selected_model": "Classical DNN",
+    "selected_seed": 22,
+    "test_samples": 86,
+    "classification_threshold": 0.5,
+    "bootstrap_resamples": 2000,
+    "confidence_interval_method": "95% stratified percentile bootstrap",
+    "metrics": {
+        "accuracy": 0.9767441860465116,
+        "precision": 1.0,
+        "sensitivity": 0.9375,
+        "specificity": 1.0,
+        "f1_score": 0.967741935483871,
+        "mcc": 0.9507985365695811,
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "brier_score": 0.016777217388153076,
+        "true_negative": 54,
+        "false_positive": 0,
+        "false_negative": 2,
+        "true_positive": 30
+    },
+    "confidence_intervals": {
+        "accuracy": {
+            "lower": 0.9418604651162791,
+            "upper": 1.0
+        },
+        "precision": {
+            "lower": 1.0,
+            "upper": 1.0
+        },
+        "sensitivity": {
+            "lower": 0.84375,
+            "upper": 1.0
+        },
+        "specificity": {
+            "lower": 1.0,
+            "upper": 1.0
+        },
+        "f1_score": {
+            "lower": 0.9152542372881356,
+            "upper": 1.0
+        },
+        "mcc": {
+            "lower": 0.8787751491205611,
+            "upper": 1.0
+        },
+        "roc_auc": {
+            "lower": 0.9999999999999999,
+            "upper": 1.0
+        },
+        "average_precision": {
+            "lower": 1.0,
+            "upper": 1.0
+        },
+        "brier_score": {
+            "lower": 0.0002777795678412076,
+            "upper": 0.043562171328812835
+        }
+    },
+    "limitations": [
+        "Single WDBC dataset",
+        "Small held-out test sample",
+        "No external clinical validation",
+        "Validation-guided model development",
+        "Research use only"
+    ]
+}

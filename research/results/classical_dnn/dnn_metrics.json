@@ -1,0 +1,15 @@
+{
+    "model": "Classical DNN",
+    "accuracy": 0.9882352941176471,
+    "precision": 1.0,
+    "sensitivity": 0.96875,
+    "specificity": 1.0,
+    "f1_score": 0.9841269841269841,
+    "mcc": 0.9750949621371168,
+    "roc_auc": 0.9976415094339622,
+    "training_time_seconds": 1.2734714999969583,
+    "best_epoch": 20,
+    "trainable_parameters": 737,
+    "train_samples": 398,
+    "validation_samples": 85
+}

@@ -1,0 +1,11 @@
+{
+    "total_records": 2149,
+    "total_columns": 35,
+    "missing_patient_ids": 0,
+    "duplicate_patient_ids": 0,
+    "duplicate_complete_rows": 0,
+    "duplicate_full_feature_rows": 0,
+    "duplicate_reduced_feature_rows": 0,
+    "invalid_numeric_entries": 0,
+    "infinite_values": 0
+}

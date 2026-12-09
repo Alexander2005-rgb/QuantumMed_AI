@@ -1,0 +1,24 @@
+{
+    "model": "QSVM",
+    "framework": "Qiskit",
+    "qubits": 4,
+    "feature_dimension": 4,
+    "feature_map": "ZZFeatureMap",
+    "feature_map_reps": 1,
+    "training_samples": 80,
+    "validation_samples": 40,
+    "training_time_seconds": 8.917376279830933,
+    "metrics": {
+        "accuracy": 0.8,
+        "precision": 0.8181818181818182,
+        "sensitivity": 0.6,
+        "specificity": 0.92,
+        "f1_score": 0.6923076923076923,
+        "roc_auc": 0.9146666666666667,
+        "mcc": 0.5637981363555521,
+        "TN": 23,
+        "FP": 2,
+        "FN": 6,
+        "TP": 9
+    }
+}

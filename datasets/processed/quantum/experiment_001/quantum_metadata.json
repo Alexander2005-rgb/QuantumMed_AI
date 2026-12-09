@@ -1,0 +1,14 @@
+{
+    "experiment": "Experiment 001",
+    "dataset": "WDBC",
+    "encoding": "Angle encoding",
+    "qubits": 4,
+    "input_features": 4,
+    "training_samples": 80,
+    "validation_samples": 40,
+    "angle_range": [
+        0.0,
+        3.141592653589793
+    ],
+    "random_state": 42
+}

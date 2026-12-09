@@ -1,0 +1,22 @@
+{
+    "experiment_type": "inference_noise_robustness",
+    "model": "fixed_precomputed_kernel_SVC",
+    "qubits": 4,
+    "train_samples": 32,
+    "validation_samples": 20,
+    "shots": 1024,
+    "seed": 42,
+    "ideal_reference": {
+        "accuracy": 0.75,
+        "precision": 1.0,
+        "sensitivity": 0.375,
+        "specificity": 1.0,
+        "f1_score": 0.5454545454545454,
+        "mcc": 0.5144957554275266,
+        "tn": 12,
+        "fp": 0,
+        "fn": 5,
+        "tp": 3
+    },
+    "note": "Training kernel is exact. Only validation kernel is estimated with noisy finite shots."
+}

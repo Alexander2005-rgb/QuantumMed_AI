@@ -1,0 +1,17 @@
+{
+    "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+    ],
+    "epochs": 20,
+    "batch_size": 8,
+    "learning_rate": 0.001,
+    "training_samples": 398,
+    "validation_samples": 85,
+    "checkpoint_rule": "minimum validation loss",
+    "dataset": "WDBC",
+    "test_set_used": false
+}

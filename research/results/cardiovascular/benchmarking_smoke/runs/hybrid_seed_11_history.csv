@@ -1,0 +1,2 @@
+epoch,train_loss,validation_loss,validation_roc_auc,epoch_time_seconds
+1,0.6962041407823563,0.7015136778354645,0.5667063915197891,0.08360490000086429

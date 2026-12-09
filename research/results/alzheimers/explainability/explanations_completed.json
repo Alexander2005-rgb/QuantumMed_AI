@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "configurations": {
+    "full_assessment": {
+      "path": "research/results/alzheimers/explainability/full_assessment/explanation_metadata.json",
+      "sha256": "e7d7ca5bfc23e523677496815d5802dca981e4f75b74b9c5ca8ac17c5a41bf92"
+    },
+    "reduced_screening": {
+      "path": "research/results/alzheimers/explainability/reduced_screening/explanation_metadata.json",
+      "sha256": "46b66a293cbacfbd0c85e15eba2caa7fd5ac12d0f5b1c4f50e3d4f590337eee8"
+    }
+  },
+  "test_partition_used_for_explanations": false,
+  "research_only": true
+}

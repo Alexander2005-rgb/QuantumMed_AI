@@ -1,0 +1,504 @@
+{
+    "model": "Classical DNN",
+    "explanation_method": "SHAP PermutationExplainer",
+    "output_explained": "Predicted malignant-class probability",
+    "background_source": "Training split",
+    "explanation_source": "Validation split",
+    "background_samples": 12,
+    "explained_samples": 3,
+    "background_row_indices": [
+        171,
+        33,
+        300,
+        209,
+        254,
+        336,
+        34,
+        169,
+        37,
+        274,
+        388,
+        79
+    ],
+    "feature_count": 30,
+    "max_additivity_error": 0.0,
+    "limitations": [
+        "Small exploratory explanation subset",
+        "Correlated features may affect attribution",
+        "SHAP does not establish causation",
+        "Research use only"
+    ],
+    "local_explanations": [
+        {
+            "validation_row_index": 0,
+            "predicted_malignant_probability": 0.0201040580868721,
+            "baseline_probability": 0.02199159065882365,
+            "feature_contributions": [
+                {
+                    "feature": "symmetry2",
+                    "standardised_value": 0.7355005741119385,
+                    "shap_value": -0.013207759708166126
+                },
+                {
+                    "feature": "compactness2",
+                    "standardised_value": -0.032555386424064636,
+                    "shap_value": 0.009173800237476824
+                },
+                {
+                    "feature": "perimeter3",
+                    "standardised_value": -0.47584959864616394,
+                    "shap_value": -0.008455957906941572
+                },
+                {
+                    "feature": "symmetry3",
+                    "standardised_value": 0.8698927760124207,
+                    "shap_value": 0.0063990186123798285
+                },
+                {
+                    "feature": "compactness1",
+                    "standardised_value": -0.14147710800170898,
+                    "shap_value": 0.005029561153302593
+                },
+                {
+                    "feature": "texture2",
+                    "standardised_value": -0.7209360599517822,
+                    "shap_value": 0.003649566089734435
+                },
+                {
+                    "feature": "fractal_dimension3",
+                    "standardised_value": 0.469496488571167,
+                    "shap_value": 0.003374298956866067
+                },
+                {
+                    "feature": "area3",
+                    "standardised_value": -0.5968571901321411,
+                    "shap_value": -0.0021643973886966705
+                },
+                {
+                    "feature": "concave_points1",
+                    "standardised_value": -0.5019931793212891,
+                    "shap_value": -0.0016895593143999577
+                },
+                {
+                    "feature": "smoothness3",
+                    "standardised_value": 0.4433509409427643,
+                    "shap_value": 0.0016742672305554134
+                },
+                {
+                    "feature": "texture3",
+                    "standardised_value": -1.3281432390213013,
+                    "shap_value": -0.0016708957652250937
+                },
+                {
+                    "feature": "concave_points2",
+                    "standardised_value": -0.5587322115898132,
+                    "shap_value": 0.0016641816279540454
+                },
+                {
+                    "feature": "radius2",
+                    "standardised_value": -0.7413549423217773,
+                    "shap_value": -0.0014275883634885158
+                },
+                {
+                    "feature": "concavity3",
+                    "standardised_value": -0.8298050761222839,
+                    "shap_value": -0.0013273324972639475
+                },
+                {
+                    "feature": "area2",
+                    "standardised_value": -0.5759046077728271,
+                    "shap_value": -0.0012078657746314985
+                },
+                {
+                    "feature": "texture1",
+                    "standardised_value": -1.424189567565918,
+                    "shap_value": -0.0006598558587332572
+                },
+                {
+                    "feature": "concavity1",
+                    "standardised_value": -0.7394891381263733,
+                    "shap_value": -0.0004207868284235375
+                },
+                {
+                    "feature": "radius3",
+                    "standardised_value": -0.6100565195083618,
+                    "shap_value": -0.0003399865236133337
+                },
+                {
+                    "feature": "symmetry1",
+                    "standardised_value": 0.24497944116592407,
+                    "shap_value": 0.0003289193070183209
+                },
+                {
+                    "feature": "concave_points3",
+                    "standardised_value": -0.4943249225616455,
+                    "shap_value": -0.00019963000280161583
+                },
+                {
+                    "feature": "smoothness2",
+                    "standardised_value": -0.05241958051919937,
+                    "shap_value": -0.0001835860311985016
+                },
+                {
+                    "feature": "fractal_dimension2",
+                    "standardised_value": 0.1418551206588745,
+                    "shap_value": -9.663224530716795e-05
+                },
+                {
+                    "feature": "smoothness1",
+                    "standardised_value": 0.7468892931938171,
+                    "shap_value": 7.416571800907337e-05
+                },
+                {
+                    "feature": "perimeter1",
+                    "standardised_value": -0.5252258777618408,
+                    "shap_value": -7.10437695185355e-05
+                },
+                {
+                    "feature": "compactness3",
+                    "standardised_value": 0.03874080628156662,
+                    "shap_value": -6.079099451502222e-05
+                },
+                {
+                    "feature": "area1",
+                    "standardised_value": -0.5648455023765564,
+                    "shap_value": -4.7644367441534996e-05
+                },
+                {
+                    "feature": "concavity2",
+                    "standardised_value": -0.6683143973350525,
+                    "shap_value": 2.1704162160554943e-05
+                },
+                {
+                    "feature": "radius1",
+                    "standardised_value": -0.5456886291503906,
+                    "shap_value": -2.1353984872499523e-05
+                },
+                {
+                    "feature": "fractal_dimension1",
+                    "standardised_value": 0.29350486397743225,
+                    "shap_value": -1.8906391536194916e-05
+                },
+                {
+                    "feature": "perimeter2",
+                    "standardised_value": -0.4445386826992035,
+                    "shap_value": -5.441950634121895e-06
+                }
+            ]
+        },
+        {
+            "validation_row_index": 1,
+            "predicted_malignant_probability": 0.020778486505150795,
+            "baseline_probability": 0.02199159065882365,
+            "feature_contributions": [
+                {
+                    "feature": "concavity3",
+                    "standardised_value": -0.6106809377670288,
+                    "shap_value": -0.004466575027133027
+                },
+                {
+                    "feature": "texture3",
+                    "standardised_value": 0.6744930744171143,
+                    "shap_value": 0.0031735436835636684
+                },
+                {
+                    "feature": "area2",
+                    "standardised_value": -0.31112200021743774,
+                    "shap_value": 0.0022728478846450653
+                },
+                {
+                    "feature": "texture1",
+                    "standardised_value": 0.556347668170929,
+                    "shap_value": 0.0015735353808850033
+                },
+                {
+                    "feature": "compactness1",
+                    "standardised_value": -0.37547555565834045,
+                    "shap_value": -0.0011661409710844364
+                },
+                {
+                    "feature": "concave_points1",
+                    "standardised_value": -0.6904173493385315,
+                    "shap_value": -0.000799127311135333
+                },
+                {
+                    "feature": "smoothness3",
+                    "standardised_value": -1.3322982788085938,
+                    "shap_value": -0.0005824480516215171
+                },
+                {
+                    "feature": "concavity2",
+                    "standardised_value": -0.03866671398282051,
+                    "shap_value": -0.0005217217840254307
+                },
+                {
+                    "feature": "perimeter2",
+                    "standardised_value": -0.13745589554309845,
+                    "shap_value": 0.00045786495320498943
+                },
+                {
+                    "feature": "symmetry3",
+                    "standardised_value": -0.7257943749427795,
+                    "shap_value": -0.0004378100081036465
+                },
+                {
+                    "feature": "texture2",
+                    "standardised_value": 1.2557756900787354,
+                    "shap_value": -0.0004335481983919944
+                },
+                {
+                    "feature": "perimeter3",
+                    "standardised_value": -0.2893255650997162,
+                    "shap_value": 0.00040579354390501976
+                },
+                {
+                    "feature": "compactness2",
+                    "standardised_value": -0.0605086013674736,
+                    "shap_value": -0.0003610312317808475
+                },
+                {
+                    "feature": "concavity1",
+                    "standardised_value": -0.5893639922142029,
+                    "shap_value": -0.00036014981257418734
+                },
+                {
+                    "feature": "symmetry2",
+                    "standardised_value": -0.014405375346541405,
+                    "shap_value": -0.00029126686664919
+                },
+                {
+                    "feature": "radius2",
+                    "standardised_value": -0.24717910587787628,
+                    "shap_value": 0.00023883511312305754
+                },
+                {
+                    "feature": "area3",
+                    "standardised_value": -0.3914387822151184,
+                    "shap_value": 0.00018051577111085314
+                },
+                {
+                    "feature": "radius3",
+                    "standardised_value": -0.308803528547287,
+                    "shap_value": 0.0001666960306465643
+                },
+                {
+                    "feature": "perimeter1",
+                    "standardised_value": -0.19430842995643616,
+                    "shap_value": 0.00015210174024105245
+                },
+                {
+                    "feature": "fractal_dimension3",
+                    "standardised_value": -0.7480356693267822,
+                    "shap_value": -0.00013840245082974607
+                },
+                {
+                    "feature": "concave_points3",
+                    "standardised_value": -0.7951809167861938,
+                    "shap_value": -0.00011405247884492022
+                },
+                {
+                    "feature": "concave_points2",
+                    "standardised_value": -0.2664435803890228,
+                    "shap_value": -0.00010952632874250412
+                },
+                {
+                    "feature": "compactness3",
+                    "standardised_value": -0.5047693252563477,
+                    "shap_value": -0.00010266806930303747
+                },
+                {
+                    "feature": "smoothness1",
+                    "standardised_value": -1.1330896615982056,
+                    "shap_value": 7.436998809377295e-05
+                },
+                {
+                    "feature": "fractal_dimension1",
+                    "standardised_value": -0.5658104419708252,
+                    "shap_value": -6.061458649734598e-05
+                },
+                {
+                    "feature": "symmetry1",
+                    "standardised_value": -0.6594216227531433,
+                    "shap_value": -5.2308663725852966e-05
+                },
+                {
+                    "feature": "fractal_dimension2",
+                    "standardised_value": -0.2797373831272125,
+                    "shap_value": 3.206303032735926e-05
+                },
+                {
+                    "feature": "radius1",
+                    "standardised_value": -0.15118147432804108,
+                    "shap_value": 2.195321333905119e-05
+                },
+                {
+                    "feature": "area1",
+                    "standardised_value": -0.2670300006866455,
+                    "shap_value": 2.0035542547704524e-05
+                },
+                {
+                    "feature": "smoothness2",
+                    "standardised_value": -0.5158259868621826,
+                    "shap_value": 1.4131811137000141e-05
+                }
+            ]
+        },
+        {
+            "validation_row_index": 2,
+            "predicted_malignant_probability": 0.9690864682197571,
+            "baseline_probability": 0.02199159065882365,
+            "feature_contributions": [
+                {
+                    "feature": "texture1",
+                    "standardised_value": 0.8922282457351685,
+                    "shap_value": 0.2233915636315942
+                },
+                {
+                    "feature": "concavity1",
+                    "standardised_value": -0.05670956149697304,
+                    "shap_value": 0.17416049415866533
+                },
+                {
+                    "feature": "perimeter3",
+                    "standardised_value": -0.15448173880577087,
+                    "shap_value": 0.17344810759338242
+                },
+                {
+                    "feature": "concave_points3",
+                    "standardised_value": 0.319251149892807,
+                    "shap_value": 0.07499751914292574
+                },
+                {
+                    "feature": "smoothness3",
+                    "standardised_value": -0.040534526109695435,
+                    "shap_value": 0.07065250546050568
+                },
+                {
+                    "feature": "texture3",
+                    "standardised_value": 0.9479520320892334,
+                    "shap_value": 0.058838787488639355
+                },
+                {
+                    "feature": "area2",
+                    "standardised_value": -0.16746826469898224,
+                    "shap_value": 0.05706211451130608
+                },
+                {
+                    "feature": "concave_points2",
+                    "standardised_value": 0.6690401434898376,
+                    "shap_value": -0.04739521296384433
+                },
+                {
+                    "feature": "radius3",
+                    "standardised_value": -0.10452921688556671,
+                    "shap_value": 0.04002051691835125
+                },
+                {
+                    "feature": "perimeter1",
+                    "standardised_value": 0.08459601551294327,
+                    "shap_value": 0.03660276842614014
+                },
+                {
+                    "feature": "fractal_dimension3",
+                    "standardised_value": -0.8512815237045288,
+                    "shap_value": 0.03371774762247999
+                },
+                {
+                    "feature": "concavity3",
+                    "standardised_value": -0.030464841052889824,
+                    "shap_value": 0.03283016701849798
+                },
+                {
+                    "feature": "texture2",
+                    "standardised_value": 0.7362979054450989,
+                    "shap_value": -0.03013660029197732
+                },
+                {
+                    "feature": "area1",
+                    "standardised_value": 0.026539048179984093,
+                    "shap_value": 0.028760754115258656
+                },
+                {
+                    "feature": "concavity2",
+                    "standardised_value": 0.04907851666212082,
+                    "shap_value": -0.027865222732846934
+                },
+                {
+                    "feature": "area3",
+                    "standardised_value": -0.22063946723937988,
+                    "shap_value": 0.0271178224744896
+                },
+                {
+                    "feature": "radius2",
+                    "standardised_value": 0.032075148075819016,
+                    "shap_value": 0.02320286872175832
+                },
+                {
+                    "feature": "fractal_dimension1",
+                    "standardised_value": -1.187831163406372,
+                    "shap_value": 0.02234582502084475
+                },
+                {
+                    "feature": "radius1",
+                    "standardised_value": 0.13342724740505219,
+                    "shap_value": 0.020816537396361436
+                },
+                {
+                    "feature": "concave_points1",
+                    "standardised_value": 0.10631143301725388,
+                    "shap_value": 0.019797366888572775
+                },
+                {
+                    "feature": "symmetry3",
+                    "standardised_value": -0.6774402260780334,
+                    "shap_value": -0.01851537466670075
+                },
+                {
+                    "feature": "symmetry1",
+                    "standardised_value": -0.6889531016349792,
+                    "shap_value": -0.018021807695428542
+                },
+                {
+                    "feature": "smoothness1",
+                    "standardised_value": -0.6283319592475891,
+                    "shap_value": -0.018020415368179485
+                },
+                {
+                    "feature": "smoothness2",
+                    "standardised_value": 0.4810003638267517,
+                    "shap_value": -0.016456740209832788
+                },
+                {
+                    "feature": "compactness2",
+                    "standardised_value": -0.4317273497581482,
+                    "shap_value": 0.009501651550332696
+                },
+                {
+                    "feature": "perimeter2",
+                    "standardised_value": 0.023042071610689163,
+                    "shap_value": 0.005253383812184133
+                },
+                {
+                    "feature": "symmetry2",
+                    "standardised_value": -0.35850778222084045,
+                    "shap_value": -0.004201199160888796
+                },
+                {
+                    "feature": "compactness3",
+                    "standardised_value": -0.5994862914085388,
+                    "shap_value": -0.003637867125992969
+                },
+                {
+                    "feature": "compactness1",
+                    "standardised_value": -0.6792991161346436,
+                    "shap_value": -0.0013173248153180075
+                },
+                {
+                    "feature": "fractal_dimension2",
+                    "standardised_value": -0.3310422897338867,
+                    "shap_value": 0.00014414063965280388
+                }
+            ]
+        }
+    ]
+}

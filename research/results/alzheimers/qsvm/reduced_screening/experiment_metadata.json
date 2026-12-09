@@ -1,0 +1,61 @@
+{
+  "configuration": "reduced_screening",
+  "preprocessing_metadata_sha256": "47f116614b32c90f5eaf09f669bb51ad78579c5c8420497fc63c3cb142bd80c5",
+  "train_subset_sha256": "6c5b34695be3fbeee3c71ee54a92a08a19969cb724ad8df1ae931271f723f14e",
+  "validation_subset_sha256": "ff0a0bd8598453b09af54b461bcff17e0151248f5a11903a059634048ea5c91a",
+  "source_quantum_train_sha256": "921ab4075adc2f385cb4054e33ad69aaad17af598a53e660b9dba6adeb817f59",
+  "source_quantum_validation_sha256": "a2326e0be9f6fac1d1ac45c5ff78b016ec19ef3e12b118d3caf60d0334fccb91",
+  "feature_columns": [
+    "q_feature_0",
+    "q_feature_1",
+    "q_feature_2",
+    "q_feature_3"
+  ],
+  "num_qubits": 4,
+  "reps": 2,
+  "entanglement": "linear",
+  "shots": null,
+  "kernel": "FidelityStatevectorKernel",
+  "seed": 42,
+  "C": 1.0,
+  "threshold": 0.5,
+  "classical_gamma": "scale",
+  "train_samples": 200,
+  "validation_samples": 100,
+  "train_kernel_shape": [
+    200,
+    200
+  ],
+  "validation_kernel_shape": [
+    100,
+    200
+  ],
+  "train_kernel_sha256": "d9336f3ff82ed445b0951f3cce6a3383d0953e2c5f810c5ef59524dc6ba4c4c4",
+  "validation_kernel_sha256": "1dbc133f9001afa50aa9fde35a8ccb48a198af334a4bcff60f82b3a4ce070c1f",
+  "validation_kernel_seconds": 0.3748000999985379,
+  "timing_note": "Training includes kernel computation for QSVM; inference median of three warmed full-subset calls including prediction kernel computation; batch throughput, not single-record latency.",
+  "models": {
+    "alzheimers_qsvm": {
+      "path": "artifacts/alzheimers/quantum_models/reduced_screening/alzheimers_qsvm.joblib",
+      "sha256": "7e6093f74235407d81a1860bbb34d9d5baeb7c19e75a174217e6387b505ae642"
+    },
+    "matched_classical_svm": {
+      "path": "artifacts/alzheimers/quantum_models/reduced_screening/matched_classical_svm.joblib",
+      "sha256": "31cbebe394ff4f7755293b08d5c35a88e8a9276c683c524018443d638d620e36"
+    }
+  },
+  "versions": {
+    "qiskit": "2.6.2",
+    "qiskit-machine-learning": "0.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "source_hashes": {
+    "qsvm_model": "0b9dd9e25f580db93a256b09b1286babb28ebdac6f374e75d7dea975737e16fb",
+    "train_qsvm": "a470d6cef2948728d3e734ce1fbac2a6600869665fc2adfb50c85340b907940b"
+  },
+  "test_set_used": false,
+  "research_only": true
+}

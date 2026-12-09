@@ -1,0 +1,30 @@
+{
+    "selection_status": "frozen",
+    "model": "Classical DNN",
+    "seed": 22,
+    "selection_dataset": "WDBC validation",
+    "selection_primary_metric": "mean roc_auc",
+    "selection_tie_breakers": [
+        "mean sensitivity",
+        "mean f1_score"
+    ],
+    "checkpoint_rule": "Run nearest to model-family mean ROC-AUC",
+    "classification_threshold": 0.5,
+    "checkpoint": "selected_model.pth",
+    "checkpoint_sha256": "da6cf381f675565cb523d13446a21e5622cfcdc7a2292e7b1c8bafd1d9056cb2",
+    "test_data_used_for_selection": false,
+    "development_summary": [
+        {
+            "model": "Classical DNN",
+            "roc_auc": 0.9972877358490566,
+            "sensitivity": 0.95,
+            "f1_score": 0.9742959549411163
+        },
+        {
+            "model": "Hybrid QNN",
+            "roc_auc": 0.9913915094339624,
+            "sensitivity": 0.91875,
+            "f1_score": 0.954516380851653
+        }
+    ]
+}

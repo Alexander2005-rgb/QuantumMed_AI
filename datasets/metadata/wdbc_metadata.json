@@ -1,0 +1,23 @@
+{
+    "dataset": "Wisconsin Diagnostic Breast Cancer",
+    "source": "UCI Machine Learning Repository",
+    "total_samples": 569,
+    "original_features": 30,
+    "quantum_features": 4,
+    "target_mapping": {
+        "Benign": 0,
+        "Malignant": 1
+    },
+    "split_sizes": {
+        "train": 398,
+        "validation": 85,
+        "test": 86
+    },
+    "pca_explained_variance": [
+        0.43692469724820254,
+        0.19226383110687367,
+        0.09744727505366668,
+        0.06670316450403499
+    ],
+    "random_state": 42
+}
